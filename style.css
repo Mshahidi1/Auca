@@ -1,0 +1,528 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'comfortaa';
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.menu{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(0, 195, 255, 0.205);
+    border-bottom: 1px solid #F0F0F0;
+    background: #F4F6F8;
+    line-height: 1.5em;
+}
+.nav{
+    display: flex;
+    padding-left: 200px;
+}
+.dropdown{
+    position: relative;
+    padding-top: 14px;
+}
+.dropdown-content{
+    background-color: #00447b;
+    width: 200px;
+    height: 40px;
+    position: absolute;
+    padding-top: 12px;
+    display: none;
+}
+.dropdown-content a{
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+}
+.dropdown-content a:hover{
+    color: #ffb400;
+}
+.button{
+    border: none;
+    background: transparent;
+    font-size: 17px;
+    color: #00447b;
+    padding-right: 20px;
+    display: flex;
+}
+.button:hover{
+    color: brown;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+.dropdown span{
+    padding-left: 700px;
+    font-style: italic;
+    font-size: 16;
+}
+i{
+    font-size: small;
+    margin-top: 3px;
+}
+.under{
+    width: auto;
+    background-color: white;
+    display: flex;
+}
+.context img{
+    margin-left: 170px;
+}
+.menu-a{
+    padding-top: 80px;
+}
+.menu-a ul{
+    display: flex;
+    margin-left: 420px;
+}
+.menu-a li a{
+    padding-left: 30px;
+    color: rgb(136, 135, 135);
+}
+.menu-a li a:hover{
+    color: brown;
+}
+.top{
+    width: auto;
+    height: 80px;
+    background-color: #00447b;
+    border-top: #ffb400 5px solid;
+    display: flex; 
+    padding-left: 200px;
+}
+.bt{
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    padding-right: 42px;
+    padding-left: 10px;
+    padding-top: 25px;
+    position: relative;
+}
+.bt:hover{
+    color: #dd8b0f;
+}
+.search{
+    width: 50px;
+    height: 50px;
+    margin-top: 12px;
+    color: white;
+    border-radius: 50%;
+    background-color: #00000056;
+    margin-left: 350px;
+    text-align: center;
+}
+.search i{
+    font-size: 20px;
+    padding-top: 11px;
+}
+.search:hover{
+    background-color: #0000002d;
+}
+.drop{
+    width: 210px;
+    padding-top: 10px;
+    position: absolute;
+    background-color: #00447b;
+    display: none;
+}
+
+.drop li{
+    padding-top: 10px;
+    padding-bottom: 12px;
+    padding-left: 10px;
+}
+.drop a{
+    color: white;
+    font-size: 14px;
+}
+.drop i{
+    font-size: 10px;
+}
+.drop a:hover{
+    color: #ffb400;
+}
+.btn:hover .drop{
+    display: block;
+}
+.foot{
+    width: auto;
+    background-color: #00447b;
+    border-top: 5px solid #dd8b0f;
+    height: 350px;
+    color: white;
+    display: flex;
+}
+.since{
+    width: 50%;
+    text-align: center;
+    padding-top: 32px;
+
+}
+.since h3{
+    font-weight: 400;
+}
+.since ul{
+    text-align: left;
+    padding-left: 427px;
+    padding-top: 30px;
+}
+
+.hea{
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.hear{
+    color: #f0f0f0d8;
+    padding-top: 3px;
+}
+
+.location{
+    width: 50%;
+    text-align: center;
+    padding-top: 32px;
+}
+.location h3{
+    font-weight: 400;
+}
+.bottom{
+    width: auto;
+    height: 40px;
+    color: #ffb400;
+    background-color: #015497;
+    padding-top: 22px;
+    font-size: 14px;
+    display: flex;
+}
+.bottom ul{
+    display: flex;
+}
+.bottom ul li{
+    margin-left: 430px;
+}
+.bottom ul li a{
+    color: #d3dde6;
+    font-weight: 600;
+    padding: 0 0 3px;
+    border-bottom: 1px solid rgba(255, 255, 255, .2);
+}
+.bottom ul li a:hover{
+    color: #ffb400;
+}
+.body{
+    padding-left: 210px;
+}
+.scroll{
+    display: flex;
+    gap: 0vw;
+    width: 1545px;
+    padding-left: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+}
+.content1,.content2{
+    list-style-type: none;
+    flex: 0 0 100%;
+    height: 500px;
+    padding-top: 20px;
+    scroll-snap-align: start;
+}
+.content1{
+    background-image:linear-gradient(rgba(255, 255, 255, 0.096)40%,rgba(0, 0, 0, 0.61)), url('img.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: left;
+}
+.card-body-text{
+    margin-top: 280px;
+    padding: 25px 5% 30px 3%;
+}
+.card-body-text h2 a{
+    background-color: white;
+    color: black;
+    font-family: 'Zilla Slab Highlight', serif;
+    font-weight: 100;
+}
+.card-body-text h2{
+    padding-bottom: 10px;
+}
+.card-body-text button{
+    width: 170px;
+    height: 45px;
+    background-color: #00458B;
+    border: none;
+    color: white;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.363);
+}
+.card-body-text button:hover{
+    color: #00458B;
+    background-color: white;
+}
+.card-body-text h3{
+    color: #fff;
+    opacity: .7;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    margin: 0 0 20px;
+    font-weight: bold;
+}
+.content2{
+    text-align: left;
+    background-image: linear-gradient(#182B4F,#09101D);
+}
+.content2 .card-body-text{
+    margin-top: 200px;
+}
+p{
+    color: white;
+}
+.scroll::scroll-button(*) {
+  border: 0;
+  font-size: 2rem;
+  background: none;
+  color: black;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.scroll::scroll-button(*):hover,
+.scroll::scroll-button(*):focus {
+  opacity: 1;
+}
+
+.scroll::scroll-button(*):active {
+  translate: 1px 1px;
+}
+
+.scroll::scroll-button(*):disabled {
+  opacity: 0.2;
+  cursor: unset;
+}
+.cards{
+    display: flex;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.card1,.card2,.card3{
+    width: 470px;
+    height: 280px;
+    background-color: #00447b;
+    margin-left: 30px;
+    justify-content: center;
+}
+
+.card1{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.479), rgba(0, 0, 0, 0.479)), url('https://auca.ac.rw/wp-content/uploads/2024/12/apply-365x240.jpg');
+    background-size: cover;
+    display: inline;
+    place-items: center;
+}
+center{
+    margin-top: 100px;
+    color: white;
+    font-weight: 100;
+}
+.card1 h3{
+    color: white;
+    font-weight: 100;
+}
+.card1 .hrd{
+    height: 1px;
+    background-color: #ffb400;
+    width: 100px;
+    transition: all 0.3s ease;
+    transform: translate3d(-25%, 0, 25%);
+}
+.card1:hover{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://auca.ac.rw/wp-content/uploads/2024/12/apply-365x240.jpg');
+}
+.card1:hover .hrd{
+    width: 150px;  
+}
+.card2{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.479), rgba(0, 0, 0, 0.479)), url('https://auca.ac.rw/wp-content/uploads/2022/05/Campuses-365x240.png');
+    background-size: cover;
+    display: inline;
+    place-items: center;
+}
+.card2 center{
+    margin-top: 100px;
+    color: white;
+    font-weight: 100;
+}
+.card2 h3{
+    color: white;
+    font-weight: 100;
+}
+.card2 .hrd{
+    height: 1px;
+    background-color: #ffb400;
+    width: 100px;
+    transition: all 0.3s ease;
+    transform: translate3d(-25%, 0, 25%);
+}
+.card2:hover{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://auca.ac.rw/wp-content/uploads/2022/05/Campuses-365x240.png');
+}
+.card2:hover .hrd{
+    width: 150px;  
+}
+.card3{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.479), rgba(0, 0, 0, 0.479)), url('https://auca.ac.rw/wp-content/uploads/2021/07/Library-1270x500-1-365x240.jpg');
+    background-size: cover;
+    display: inline;
+    place-items: center;
+}
+.card3 center{
+    margin-top: 100px;
+    color: white;
+    font-weight: 100;
+}
+.card3 h3{
+    color: white;
+    font-weight: 100;
+}
+.card3 .hrd{
+    height: 1px;
+    background-color: #ffb400;
+    width: 100px;
+    transition: all 0.3s ease;
+    transform: translate3d(-25%, 0, 25%);
+}
+.card3:hover{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://auca.ac.rw/wp-content/uploads/2021/07/Library-1270x500-1-365x240.jpg');
+}
+.card3:hover .hrd{
+    width: 150px;  
+}
+
+.mid{
+    display: flex;
+    margin-left: 235px;
+    background-color: white;
+    box-shadow: 3px 3px rgb(214, 214, 214);
+}
+.midimg{
+    width: 400px;
+    background: #FFFFFF;
+    color: #00447B;
+}
+.midimg img{
+    width: 900px;
+    height: auto;
+}
+.LatestNews{
+    width: 58.5vw;
+    background-color: #FFFFFF;
+    padding: 2%;
+    margin-left: -2%;
+    margin-top: 2%;
+    color: #00447B;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.glallery{
+    width: 58.5vw;
+    background-color: #FFFFFF;
+    padding: 2%;
+    margin-left: -2%;
+    margin-top: 2%;
+    color: #00447B;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.glallery2{
+    width: 58.5vw;
+    background-color: #FFFFFF;
+    color: #00447B;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin-left: -2%;
+    padding: 2%;
+    margin-top: 2%;
+}
+.glallery2 img{
+    height: 250px;
+    width: 370px;
+}
+
+.grids{
+    display: flex;
+    padding: 2%;
+    justify-content: space-between;
+    margin-right: -2%;
+}
+
+.grids img{
+    height: 250px;
+    width: 370px;
+}
+
+.mid1{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    padding: 2%;
+    margin-right: 7.5%;
+    background: #A41D31;
+    border-top: 4px solid #ffb400;
+    width: 350px;
+    line-height: 1.6;
+}
+
+.mid2{
+    margin-top: 5%;
+    color: white;
+    padding: 2%;
+    margin-right: 7.5%;
+    background: #1B3058;
+    border-top: 4px solid #ffb400;
+    width: 350px;
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+.mid3{
+    margin-top: 5%;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    padding: 2%;
+    margin-right: 7.5%;
+    background: #FFFFFF;
+}
+
+.mid3 h3{
+    color: #00447B;
+    font-size: 25px;
+}
+
+.mid3 img{
+    width: 370px;
+}
+
+.mid2pra{
+    background-color: #184C7F;
+    padding: 5%;
+    padding-top: 1%;
+    color: white;
+}
+.mid2 .para{
+    color: #8DABCD;
+}
+.mid2 .para a{
+    color: white;
+}
+.hr{
+    background-color: rgba(255, 255, 255, 0.493);
+    height: 1px;
+    width: auto;
+}
